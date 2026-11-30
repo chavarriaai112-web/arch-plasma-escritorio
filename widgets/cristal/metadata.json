@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Category": "System Information",
+        "Description": "Controles rápidos de Plasma con mosaicos translúcidos",
+        "Icon": "preferences-system",
+        "Id": "local.archplasma.cristal",
+        "License": "GPL-3.0-or-later",
+        "Name": "Centro de control",
+        "Website": "https://github.com/artyommargaryan/plasma-liquid-glass",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
